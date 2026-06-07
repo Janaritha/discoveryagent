@@ -1,0 +1,91 @@
+Company: TechCorp Enterprises
+Document: IT Infrastructure and Systems Overview
+Date: 2024
+
+---
+
+OVERVIEW
+
+TechCorp Enterprises operates a complex technology ecosystem to support its global operations spanning 12 countries and 8,000+ employees. This document outlines the core enterprise systems, cloud infrastructure, and integrations currently in use across all departments.
+
+---
+
+CRM & SALES
+
+Our primary CRM platform is Salesforce Sales Cloud, used by the entire sales team of 500+ reps. It manages leads, opportunities, accounts, and contacts. Salesforce is integrated with HubSpot for marketing automation and lead nurturing. Customer data, deal stages, and revenue forecasts are tracked in Salesforce. The Salesforce instance is connected to our ERP system via MuleSoft middleware.
+
+---
+
+ERP & FINANCE
+
+We use SAP S/4HANA as our enterprise resource planning system. It handles finance, accounting, procurement, supply chain, and HR modules. SAP is critical for financial reporting and is integrated with our data warehouse. Oracle Financials is used by the APAC region specifically for local compliance reasons. QuickBooks is used by a few smaller subsidiaries for basic bookkeeping.
+
+---
+
+HUMAN RESOURCES
+
+Workday is our primary HRMS for global HR operations including payroll, recruitment, performance management, and benefits administration. Employee records, payroll data, and organizational hierarchy are managed in Workday. It integrates with ADP for payroll processing in the US and Canada. For talent acquisition, we use Greenhouse ATS (Applicant Tracking System) which feeds candidate data into Workday upon hire.
+
+---
+
+COMMUNICATION & COLLABORATION
+
+Microsoft Teams is the primary communication platform used across the organization. Slack is used by the Engineering and Product teams for technical discussions. Email is handled via Microsoft Exchange / Outlook. Video conferencing is primarily done via Zoom. Confluence is used by teams for documentation and knowledge management. JIRA is used by Engineering for project and issue tracking.
+
+---
+
+DATA & ANALYTICS
+
+Our primary data warehouse is Snowflake, hosted on AWS. Data pipelines are built using Apache Airflow for orchestration and dbt (data build tool) for transformation. Tableau is used for BI dashboards and reporting across business units. Marketing analytics is handled by Google Analytics 4 and Mixpanel for product usage tracking. Looker is used by the data team for ad-hoc exploration.
+
+---
+
+CLOUD INFRASTRUCTURE
+
+Primary cloud provider is Amazon Web Services (AWS). We use EC2 for compute, S3 for object storage, RDS for relational databases (PostgreSQL primarily), and Lambda for serverless workloads. Google Cloud Platform (GCP) is used for ML workloads and BigQuery for some analytics pipelines. Azure is used by the Microsoft stack (Active Directory, SharePoint).
+
+---
+
+DATABASES
+
+PostgreSQL is our primary transactional database. MongoDB is used by the product team for unstructured/document data. Redis is used for caching and session management. Elasticsearch is used for search functionality across the product. MySQL is used by a few legacy internal tools.
+
+---
+
+PAYMENT & COMMERCE
+
+Stripe is our primary payment processing platform for online transactions. PayPal is supported as an alternative payment method. For enterprise billing, we use Zuora for subscription management. Chargebee is used by one subsidiary for its SaaS billing.
+
+---
+
+SECURITY & IDENTITY
+
+Okta is used for Identity and Access Management (IAM) and Single Sign-On (SSO) across all SaaS tools. CrowdStrike is our endpoint detection and response (EDR) solution. Palo Alto Networks firewall is used for network security. HashiCorp Vault is used for secrets management in engineering environments.
+
+---
+
+APIs & INTEGRATIONS
+
+MuleSoft is the enterprise integration platform connecting SAP, Salesforce, and other core systems. We expose internal APIs via AWS API Gateway. Twilio is used for SMS notifications and voice communications in our product. SendGrid handles transactional email delivery. Segment is used as a customer data platform (CDP) to unify event data across marketing and product tools.
+
+---
+
+DEVOPS & ENGINEERING
+
+GitHub is used for source code management. Jenkins is the primary CI/CD pipeline tool, with some teams migrating to GitHub Actions. Docker and Kubernetes (EKS on AWS) are used for containerized deployments. Terraform is used for infrastructure-as-code. Datadog is used for application performance monitoring (APM), logging, and alerting.
+
+---
+
+CUSTOMER SUPPORT
+
+Zendesk is our primary customer support ticketing system. It is integrated with Salesforce to link support cases to customer accounts. Intercom is used for live chat on the website and in-app messaging. Freshdesk is used by one regional team as a secondary support tool.
+
+---
+
+DOCUMENT MANAGEMENT
+
+SharePoint is used for internal document management and intranet. Google Drive / Google Workspace is used by some teams for collaborative documents and spreadsheets. DocuSign is used for digital signatures and contract management.
+
+---
+
+END OF DOCUMENT
